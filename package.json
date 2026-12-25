@@ -8,6 +8,6 @@
     "tutorial:screenshots": "node docs/tutorial/capture_tutorial_screenshots.js"
   },
   "devDependencies": {
-    "@playwright/test": "^1.54.2"
+    "@playwright/test": "^1.66.1"
   }
 }
